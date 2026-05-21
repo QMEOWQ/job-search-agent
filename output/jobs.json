@@ -1,0 +1,799 @@
+{
+  "rounds": [
+    {
+      "round": 2,
+      "timestamp": "2026-03-18 15:27:37",
+      "jobs": [
+        {
+          "title": "大模型Agent算法工程师",
+          "company": "中联重科",
+          "location": "长沙岳麓区",
+          "salary": "2-3万",
+          "benefits": "五险一金,工作环境好,准时发工资",
+          "tech_tags": "大模型,Agent,Python,Java,PyTorch,TensorFlow,Transformer,LangChain",
+          "requirements": "熟悉Python/Java,熟悉PyTorch/TensorFlow,了解Transformer架构及主流大模型,了解LangChain等Agent开发框架",
+          "source": "智联招聘",
+          "job_url": "https://www.zhaopin.com/jobdetail/CC130731060J40804525211.htm"
+        },
+        {
+          "title": "感知算法工程师-- 机器学习/视觉算法（L4）",
+          "company": "文远知行",
+          "location": "上海虹口区",
+          "salary": "3-6万·15薪",
+          "benefits": "",
+          "tech_tags": "机器学习,深度学习,计算机视觉,模型优化,C++,多传感器融合,2D跟踪,3D跟踪",
+          "requirements": "机器学习/深度学习，计算机视觉，模型优化，C++编程能力，多传感器融合，2d/3d跟踪",
+          "source": "智联招聘",
+          "job_url": "https://www.zhaopin.com/jobdetail/CC841207690J40821277907.htm"
+        },
+        {
+          "title": "机器学习算法工程师",
+          "company": "中国电子科技集团公司电子科学研究院",
+          "location": "北京",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "深度学习,迁移学习,强化学习,对抗学习,Python,C++,Matlab,Caffe,PyTorch,TensorFlow",
+          "requirements": "深度学习、迁移学习、强化学习、对抗学习等算法应用研究，Python/C++/Matlab编程，熟悉Caffe/PyTorch/Tensorflow框架",
+          "source": "智联招聘",
+          "job_url": "http://special.zhaopin.com/campus/2019/bf/zgdz100981/"
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "timestamp": "2026-03-18 15:47:58",
+      "jobs": [
+        {
+          "title": "AI 应用开发工程师 (LLM/Agent 方向)",
+          "company": "西安多普多信息科技有限公司",
+          "location": "西安碑林区西工大创新大厦A座三层3006室",
+          "salary": "1.5-2.5万",
+          "benefits": "",
+          "tech_tags": "LLM,Agent,Python,Pandas,Numpy,LangChain,LlamaIndex,NLP,大模型,API",
+          "requirements": "精通Python，熟悉Pandas/Numpy；熟悉LangChain、LlamaIndex等框架；有NLP项目经验；熟悉大模型API特性。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC626659880J40862912803.htm"
+        },
+        {
+          "title": "26届校招—AI数据处理工程师—成都",
+          "company": "思特奇",
+          "location": "成都锦江区",
+          "salary": "1-1.5万·13薪",
+          "benefits": "五险一金、管理人性化、工作环境好、氛围活跃",
+          "tech_tags": "Python,数据挖掘,决策树,逻辑回归,机器学习,关系型数据库,非结构化数据库",
+          "requirements": "熟悉关系型和非结构化数据库，精通Python及数据挖掘算法，理解决策树、逻辑回归等机器学习方法，具备数据挖掘全流程能力。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC120747250J40831349411.htm"
+        },
+        {
+          "title": "26届校招—强化学习工程师—北京/成都",
+          "company": "思特奇",
+          "location": "成都锦江区",
+          "salary": "1.4-2万·13薪",
+          "benefits": "五险一金、管理人性化、工作环境好",
+          "tech_tags": "强化学习,Java,C++,Python,算法",
+          "requirements": "硕士学历，计算机相关专业；熟练掌握Java/C++/Python等编程语言；有强化学习算法研究或项目经验优先",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC120747250J40831314911.htm"
+        },
+        {
+          "title": "AI应用开发工程师/AI工程师",
+          "company": "郑州爱普锐科技有限公司",
+          "location": "郑州中原区",
+          "salary": "1-1.5万",
+          "benefits": "双休、五险、带薪年假、节日福利、团建活动",
+          "tech_tags": "Python,C++,C#,大模型,AI应用框架,深度学习",
+          "requirements": "精通Python，熟悉C++、C#，熟悉大模型本地私有化部署，有AI应用框架开发经验，2年以上AI开发经验",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC188075320J40833720211.htm"
+        },
+        {
+          "title": "26届校招—强化学习工程师—北京/成都",
+          "company": "思特奇",
+          "location": "北京 海淀区",
+          "salary": "1.4-2万·13薪",
+          "benefits": "五险一金、管理人性化、工作环境好",
+          "tech_tags": "强化学习,Java,C++,Python,算法",
+          "requirements": "硕士学历，计算机相关专业；熟练掌握Java/C++/Python；有强化学习算法研究经验优先",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC120747250J40831314811.htm"
+        },
+        {
+          "title": "AI Agent优化工程师（AI算法）",
+          "company": "淘宝",
+          "location": "杭州余杭区",
+          "salary": "150-300元/天",
+          "benefits": "可转正",
+          "tech_tags": "LLM,Transformer,AI协议,Python,PyTorch",
+          "requirements": "计算机、数学、统计学等相关专业硕士/博士优先，深入理解Transformer和主流LLM模型架构，掌握主流AI协议，较强Python编程能力，精通Pytorch。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC598182430J40759517406.htm"
+        },
+        {
+          "title": "Vibe Coding 工程师（AI 编程方向）",
+          "company": "北京星美铸健科技有限公司",
+          "location": "北京丰台区",
+          "salary": "1.5-2万",
+          "benefits": "",
+          "tech_tags": "AI,AI智能体,AI编程,机器学习,深度学习",
+          "requirements": "AI智能体开发、AI编程辅助；需产品能力、AI应用了解、代码基础、AI工具使用、机器学习/深度学习经验。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CCL1509683420J40881454203.htm"
+        },
+        {
+          "title": "ai应用工程师（互联网 自研）",
+          "company": "江苏猎宝网络科技股份有限公司",
+          "location": "南京玄武区",
+          "salary": "2.5-3.5万",
+          "benefits": "五险一金、带薪年假、节日福利、员工活动、生日福利、餐后福利",
+          "tech_tags": "Dify,LangChain,Python,大模型微调,Agent,RAG,向量数据库,MCP,DSL",
+          "requirements": "熟悉Dify、LangChain等框架，Python脚本语言，大模型微调，Agent开发，RAG技术栈，向量数据库，MCP协议，DSL定义与执行引擎开发",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC272311010J40820955707.htm"
+        },
+        {
+          "title": "数据挖掘工程师",
+          "company": "北京思特奇信息技术股份有限公司",
+          "location": "北京/太原",
+          "salary": "1.4-2万·13薪",
+          "benefits": "五险一金,管理人性化,工作环境好,氛围活跃",
+          "tech_tags": "SQL,数据挖掘,关系型数据库,Python,决策树,逻辑回归",
+          "requirements": "熟悉SQL,精通数据挖掘方法,熟悉至少一种关系型数据库,掌握Python优先,理解决策树、逻辑回归等算法",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC120747250J40831330411.htm"
+        }
+      ]
+    },
+    {
+      "round": 7,
+      "timestamp": "2026-03-18 16:17:18",
+      "jobs": [
+        {
+          "title": "高级售前工程师（教育AI产品)",
+          "company": "北京智谱华章科技股份有限公司",
+          "location": "北京海淀区搜狐媒体大厦1",
+          "salary": "1.8-2.5万",
+          "benefits": "",
+          "tech_tags": "AI,教育AI",
+          "requirements": "5年以上IT/AI行业经验，3年以上教育行业售前经验，熟悉AI技术及教育行业需求，具备方案设计和沟通能力。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC854626770J40933722502.htm"
+        },
+        {
+          "title": "全栈技术研发主管(AI应用深)",
+          "company": "南京微珂创易网络科技有限公司",
+          "location": "江苏省南京市江宁区麒麟门镇宾园街96号东南大厦21楼2102室南京数岳智能科技有限公司",
+          "salary": "2-2.6万",
+          "benefits": "",
+          "tech_tags": "Python,全栈开发,AI应用,系统设计",
+          "requirements": "系统设计能力，Python全栈开发，AI应用与业务价值连接，团队领导与组织建设",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CCL1318152760J40921342708.htm"
+        },
+        {
+          "title": "天猫视觉设计师（居家办公 + AI 擅长）",
+          "company": "苏州巨科网络科技有限公司",
+          "location": "哈尔滨松北区",
+          "salary": "5000-9000元",
+          "benefits": "远程办公、带薪AI培训、高奖金、时间自由",
+          "tech_tags": "AI,PS",
+          "requirements": "自驱力强、拥抱AI变化、沟通在线、审美出众，擅长AI工具如PS",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC582985420J40814462609.htm"
+        },
+        {
+          "title": "AI Agent开发工程师",
+          "company": "郑州诺云网络科技有限公司",
+          "location": "郑州中原区",
+          "salary": "1.4-2万",
+          "benefits": "五险一金、带薪年假、年终奖、下午茶、部门团建、节日福利、年度旅游",
+          "tech_tags": "AI Agent,大模型,数据库",
+          "requirements": "本科及以上学历，3年以上后端开发经验，2年以上AI应用开发经验，熟悉AI Agent开发框架和大模型平台，具备数据库基础，逻辑思维清晰。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC437057480J40834536901.htm"
+        },
+        {
+          "title": "AI视频师",
+          "company": "北京三月雨文化传播有限责任公司",
+          "location": "北京丰台区",
+          "salary": "6000-11000元",
+          "benefits": "六险一金、免费三餐、节日礼物、交通补贴、通讯补贴",
+          "tech_tags": "AI大模型,视频生成,Premiere Pro,After Effects",
+          "requirements": "熟练使用AI大模型生成视频，精通Premiere Pro、After Effects等软件，具备艺术审美和视频节奏把控能力",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC161216220J40800395616.htm"
+        },
+        {
+          "title": "算法工程师（机器学习、人工智能）（校园招聘）",
+          "company": "中国恩菲工程技术有限公司",
+          "location": "北京海淀区复兴路12号院",
+          "salary": "1.2-1.5万",
+          "benefits": "工作环境好,同事很nice,交通便利,人际关系好",
+          "tech_tags": "机器学习,人工智能,Python,C/C++,PyTorch,TensorFlow,工业时序数据,图像,视频数据",
+          "requirements": "硕士及以上学历，计算机科学、人工智能等相关专业。掌握机器学习核心方法，熟练使用Python或C/C++，熟悉PyTorch或TensorFlow，具备处理工业时序数据、图像/视频数据的能力。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC135816980J40835637608.htm"
+        },
+        {
+          "title": "机器学习工程师（推荐系统方向）",
+          "company": "信必优(深圳)信息技术有限公司广州分公司",
+          "location": "成都武侯区",
+          "salary": "1.8-3万",
+          "benefits": "",
+          "tech_tags": "推荐系统,NLP,深度学习,Python,机器学习,算法",
+          "requirements": "5年以上机器学习/算法经验，精通Python，熟悉推荐系统、NLP技术，有深度学习框架经验",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CCL1486636660J40885886612.htm"
+        },
+        {
+          "title": "算法工程师（大模型、机器学习/深度学习、Python）",
+          "company": "软通动力信息技术(集团)股份有限公司",
+          "location": "武汉洪山区",
+          "salary": "1.1-1.4万",
+          "benefits": "工作环境好,同事很nice,人际关系好,团队执行强,氛围活跃,免费班车,管理人性化,准时发工资",
+          "tech_tags": "大模型,深度学习,Python,C++,C,视觉AI,ResNet,YOLO,Transformer,机器学习",
+          "requirements": "本科理工类,3年以上算法经验,熟悉Python/C++/C,有算法开发测试部署经验,熟悉视觉AI算法模型如ResNet/YOLO/Transformer等",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC000544460J40735552816.htm"
+        },
+        {
+          "title": "算法工程师（大模型、机器学习/深度学习、Python）",
+          "company": "软通动力信息技术(集团)股份有限公司",
+          "location": "西安长安区",
+          "salary": "1.1-1.4万",
+          "benefits": "免费班车、准时发工资、工作环境好、管理人性化",
+          "tech_tags": "大模型,机器学习,深度学习,Python,C++,C,运筹优化,时间序列",
+          "requirements": "本科理工类，3年以上算法经验，熟悉Python/C++/C，有大模型、机器学习、深度学习、运筹优化、时间序列经验",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC000544460J40735552716.htm"
+        },
+        {
+          "title": "算法工程师（大模型、机器学习/深度学习、Python）",
+          "company": "软通动力信息技术(集团)股份有限公司",
+          "location": "深圳龙岗区",
+          "salary": "1.2-1.6万",
+          "benefits": "工作环境好,同事很nice,人际关系好,团队执行强,氛围活跃,免费班车,管理人性化,准时发工资",
+          "tech_tags": "大模型,机器学习,深度学习,Python,C++,C,视觉AI,算法模型",
+          "requirements": "本科理工类,2年以上算法经验,熟悉Python/C++/C,有算法开发、测试及部署经验,熟悉视觉AI算法模型优先",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC000544460J40735553916.htm"
+        }
+      ]
+    },
+    {
+      "round": 9,
+      "timestamp": "2026-03-18 16:28:33",
+      "jobs": [
+        {
+          "title": "26届校招—AI测试工程师—北京/成都/合肥/太原",
+          "company": "思特奇",
+          "location": "成都锦江区",
+          "salary": "1.4-2万·13薪",
+          "benefits": "五险一金、管理人性化、工作环境好、团队执行强",
+          "tech_tags": "AI,数据库,Linux,Python,Java,测试",
+          "requirements": "计算机相关专业硕士，熟悉数据库、Linux、Python/Java，掌握测试方法论及工具，有AI技术了解者优先",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC120747250J40831298211.htm"
+        },
+        {
+          "title": "【2026届】华为校招-AI软件工程师",
+          "company": "华为技术有限公司",
+          "location": "苏州工业园区",
+          "salary": "面议",
+          "benefits": "华为大学培训、专家管理双通道晋升、全球化工作机会",
+          "tech_tags": "AI,深度学习,计算机视觉,C++,Java,Python,Rust,TensorFlow,PyTorch,深度神经网络",
+          "requirements": "计算机或AI相关专业，熟练C++/Java/Python/Rust，熟悉Tensorflow/pytorch等框架，了解深度神经网络、计算机视觉等AI算法",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC000542940J40809689614.htm"
+        },
+        {
+          "title": "算法工程师（AI工程化工程师方向）",
+          "company": "四川九洲防控科技有限责任公司",
+          "location": "绵阳涪城区",
+          "salary": "1.3-2.6万",
+          "benefits": "周末双休、五险两金、高温假、带薪年假、餐补、加班补助、交通补助、股票期权、节日福利",
+          "tech_tags": "AI,信号处理,Matlab,Python,C++,算法架构",
+          "requirements": "硕士学历，计算机、电子信息、自动化、人工智能等相关专业优先；熟悉雷达原理、信号处理；掌握Matlab、Python、C++；具备AI算法架构设计及工程实现能力。",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC569121930J40827649701.htm"
+        },
+        {
+          "title": "AI测试工程师",
+          "company": "思特奇",
+          "location": "北京/成都/合肥/太原",
+          "salary": "1.4-2万·13薪",
+          "benefits": "五险一金, 管理人性化, 工作环境好, 团队执行强",
+          "tech_tags": "Python,Java,数据库,操作系统,AI",
+          "requirements": "计算机相关专业硕士, 熟悉数据库和操作系统, 掌握Python/Java, 基础测试方法论, 测试工具使用经验, AI技术了解者优先",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC120747250J40831298511.htm"
+        },
+        {
+          "title": "AI软件工程师",
+          "company": "华为技术有限公司",
+          "location": "广东省东莞市松山湖科技产业园区环湖路99号",
+          "salary": "面议",
+          "benefits": "华为大学培训、专家管理双通道晋升、全球化工作机会",
+          "tech_tags": "AI,C++,Java,Python,Rust,TensorFlow,PyTorch,AI算法",
+          "requirements": "计算机或AI相关专业，熟练C++/Java/Python/Rust，熟悉TensorFlow/PyTorch等框架，有AI算法开发经验",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC000542940J40809689514.htm"
+        }
+      ]
+    },
+    {
+      "round": 11,
+      "timestamp": "2026-03-18 17:09:57",
+      "jobs": []
+    },
+    {
+      "round": 19,
+      "timestamp": "2026-04-17 16:51:36",
+      "jobs": []
+    },
+    {
+      "round": 20,
+      "timestamp": "2026-04-17 16:54:31",
+      "jobs": []
+    },
+    {
+      "round": 23,
+      "timestamp": "2026-04-17 17:58:07",
+      "jobs": []
+    },
+    {
+      "round": 22,
+      "timestamp": "2026-04-17 17:59:37",
+      "jobs": [
+        {
+          "title": "【延吉 机 器 学 习 工 程 师 招 聘 _ 机 器 学 习 工 程 师 招 聘 信息】-延吉前 程 无忧",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "NLP",
+          "requirements": "职位标题: 【延吉 机 器 学 习 工 程 师 招 聘 _ 机 器 学 习 工 程 师 招 聘 信息】-延吉前 程 无忧 招聘来源: 前程无忧 岗位链接: https://msearch.51job.com/jobs/yanji/jiqixuexi/ 搜索摘要: 延吉自然语言处理(NLP) 招 聘 延吉 机 器 学 习 工 程 师 招 聘 延吉语音识别 工 程 师 招 聘 延吉 机 器 视觉 工",
+          "source": "前程无忧",
+          "job_url": "https://msearch.51job.com/jobs/yanji/jiqixuexi/"
+        },
+        {
+          "title": "campus.51job.com/ecovacs2018/index_a.html",
+          "company": "",
+          "location": "苏州.",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: campus.51job.com/ecovacs2018/index_a.html 招聘来源: 前程无忧 岗位链接: https://campus.51job.com/ecovacs2018/index_a.html 搜索摘要: Vslam算法. 苏州. 机 器 学 习 算法. 苏州. 嵌入式软件. 苏州. 自然语言处理软件 工 程 师 . 苏州. 应用开发软件 工 程 师 . 苏州.",
+          "source": "前程无忧",
+          "job_url": "https://campus.51job.com/ecovacs2018/index_a.html"
+        },
+        {
+          "title": "机 器 学 习 工 程 师 岗位职责要求| 机 器 学 习 工 程 师 是做什么的-无忧职场百科",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 机 器 学 习 工 程 师 岗位职责要求| 机 器 学 习 工 程 师 是做什么的-无忧职场百科 招聘来源: 前程无忧 岗位链接: https://baike.51job.com/zhiwei/73011/ 搜索摘要: 初级 机 器 学 习 工 程 师 . 中级 机 器 学 习 工 程 师 . 学 历要求： 本科. 机 器 学 习 工 程 师 工 资薪酬水平(人民币/月).",
+          "source": "前程无忧",
+          "job_url": "https://baike.51job.com/zhiwei/73011/"
+        },
+        {
+          "title": "xiaoyuan.zhaopin.com/job/CC145093010J40343417305",
+          "company": "",
+          "location": "深度学习等；",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "深度学习,机器学习,NLP",
+          "requirements": "职位标题: xiaoyuan.zhaopin.com/job/CC145093010J40343417305 招聘来源: 智联招聘 岗位链接: https://xiaoyuan.zhaopin.com/job/CC145093010J40343417305 搜索摘要: 岗位职责： 1、研究数据挖掘或统计学习领域的前沿技术，涉及机器学习、深度学习等； 2、打造 AI 人脸、物品和NLP等算法引擎，支",
+          "source": "智联招聘",
+          "job_url": "https://xiaoyuan.zhaopin.com/job/CC145093010J40343417305"
+        },
+        {
+          "title": "xiaoyuan.zhaopin.com/company/KA0000402826D90000016000",
+          "company": "",
+          "location": "北京.",
+          "salary": "面议",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: xiaoyuan.zhaopin.com/company/KA0000402826D90000016000 招聘来源: 智联招聘 岗位链接: https://xiaoyuan.zhaopin.com/company/KA0000402826D90000016000 搜索摘要: 算法 工 程 师 （ AI 方向）-北京. 面议.开发 工 程 师 （JAVA）-开发四部.",
+          "source": "智联招聘",
+          "job_url": "https://xiaoyuan.zhaopin.com/company/KA0000402826D90000016000"
+        },
+        {
+          "title": "【滨州系统集成 工 程 师 招 聘_滨州 招 聘系统集成 工 程 师 人才】-滨州猎聘",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 【滨州系统集成 工 程 师 招 聘_滨州 招 聘系统集成 工 程 师 人才】-滨州猎聘 招聘来源: 猎聘 岗位链接: https://www.liepin.com/city-binzhou/career/xitongjicheng/ 搜索摘要: 招 商专员 （ AI 方向， 校 招 岗）.屏端andriod系统 工 程 师 .",
+          "source": "猎聘",
+          "job_url": "https://www.liepin.com/city-binzhou/career/xitongjicheng/"
+        },
+        {
+          "title": "【[劳动 法 |薪酬]事假该怎么扣工资？_ 职场资讯】 前 程 无 忧 手机网_触屏版",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 【[劳动 法 |薪酬]事假该怎么扣工资？_ 职场资讯】 前 程 无 忧 手机网_触屏版 招聘来源: 前程无忧 岗位链接: https://m.51job.com/news/detail.php?newsid=05_375721 搜索摘要: 如有更多疑问，欢迎进入 无 忧 专家解惑所提问<<<<.",
+          "source": "前程无忧",
+          "job_url": "https://m.51job.com/news/detail.php?newsid=05_375721"
+        },
+        {
+          "title": "【香港 算 法 工程师招聘_香港招聘 算 法 工程师人才】-香港猎聘",
+          "company": "香港",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "大模型",
+          "requirements": "职位标题: 【香港 算 法 工程师招聘_香港招聘 算 法 工程师人才】-香港猎聘 招聘来源: 猎聘 岗位链接: https://www.liepin.com/city-hongkong/career/suanfakaifa/ 搜索摘要: 量化猎头（ 应 届 和实习也招，各类岗位都招）. 大模型 算 法 专家 P7-9. 【 香港 】.猎头顾问. AI 算 法 工程师.",
+          "source": "猎聘",
+          "job_url": "https://www.liepin.com/city-hongkong/career/suanfakaifa/"
+        },
+        {
+          "title": "【飞猪2026 届 实习生校园招聘】详细信息-猎聘校园",
+          "company": "飞猪2026 届 实习生校园招聘",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 【飞猪2026 届 实习生校园招聘】详细信息-猎聘校园 招聘来源: 猎聘 岗位链接: https://www.liepin.com/campus/project-detail/14265328/ 搜索摘要: 【实习生岗位】 技术类：安全攻防工程师、前端开发工程师、客户端开发工程师、数据开发工程师、测试开发工程师、JAVA 研发工程师、 算 法 工程师 设计类：创意设计师、",
+          "source": "猎聘",
+          "job_url": "https://www.liepin.com/campus/project-detail/14265328/"
+        },
+        {
+          "title": "射频工 程 师岗位职责要求|射频工 程 师是做什么的- 无 忧 职场百科",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 射频工 程 师岗位职责要求|射频工 程 师是做什么的- 无 忧 职场百科 招聘来源: 前程无忧 岗位链接: https://baike.51job.com/zhiwei/28151/ 搜索摘要: APP下载. 招 聘 信息| 我要 招 聘 . 前 程 无 忧 .运营 招 聘 医护 招 聘 保安 招 聘 财务会计 招 聘 设计师 招 聘 工 程 师 招 聘 行政人事 招 聘 普工工人 招",
+          "source": "前程无忧",
+          "job_url": "https://baike.51job.com/zhiwei/28151/"
+        },
+        {
+          "title": "【算法 工 程 师 招聘_招聘算法 工 程 师 人才】-猎聘",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 【算法 工 程 师 招聘_招聘算法 工 程 师 人才】-猎聘 招聘来源: 猎聘 岗位链接: https://www.liepin.com/career/suanfakaifa/ 搜索摘要: AI 模 型 算法 工 程 师 . 工 程 师 招聘 飞行器软件开发 工 程 师 招聘 大 模 型 算法招聘 电机算法初级 工 程 师 招聘 高性能并行算法 工 程 师 招聘 数字人 工 程 师 招",
+          "source": "猎聘",
+          "job_url": "https://www.liepin.com/career/suanfakaifa/"
+        },
+        {
+          "title": "【岚图汽车2026届 校 园 招 聘 】详细信息- 猎 聘 校 园",
+          "company": "岚图汽车2026届 校 园 招 聘",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 【岚图汽车2026届 校 园 招 聘 】详细信息- 猎 聘 校 园 招聘来源: 猎聘 岗位链接: https://www.liepin.com/campus/project-detail/14068630/ 搜索摘要: 热门 校 招 . 北京 招 聘 网 上海 招 聘 网 广州 招 聘 网 厦门 招 聘 网 杭州 招 聘 网 郑州 招 聘 网 南京 招 聘 网 天津 招 聘 网 重庆",
+          "source": "猎聘",
+          "job_url": "https://www.liepin.com/campus/project-detail/14068630/"
+        },
+        {
+          "title": "产品 工 艺 工 程 师 岗位职责要求|产品 工 艺 工 程 师 是做什么的- 无 忧 职场百科",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: 产品 工 艺 工 程 师 岗位职责要求|产品 工 艺 工 程 师 是做什么的- 无 忧 职场百科 招聘来源: 前程无忧 岗位链接: https://baike.51job.com/zhiwei/05471/ 搜索摘要: 前 程 无 忧 .初级产品 工 艺 工 程 师 . 中级产品 工 艺 工 程 师 . 高级产品 工 艺 工 程 师 . 学历要求： 大专.",
+          "source": "前程无忧",
+          "job_url": "https://baike.51job.com/zhiwei/05471/"
+        }
+      ]
+    },
+    {
+      "round": 25,
+      "timestamp": "2026-04-17 18:03:08",
+      "jobs": []
+    },
+    {
+      "round": 24,
+      "timestamp": "2026-04-17 18:03:16",
+      "jobs": [
+        {
+          "title": "xiaoyuan.zhaopin.com/job/CC145093010J40436470205",
+          "company": "",
+          "location": "",
+          "salary": "",
+          "benefits": "",
+          "tech_tags": "",
+          "requirements": "职位标题: xiaoyuan.zhaopin.com/job/CC145093010J40436470205 招聘来源: 智联招聘 岗位链接: https://xiaoyuan.zhaopin.com/job/CC145093010J40436470205 搜索摘要: 优先专业： 1、计算机、物联网、人工智能等相关专业 2、通信工程、电子信息等相关专业 3、 数 学、应用 数 学、统计学等相关专业",
+          "source": "智联招聘",
+          "job_url": "https://xiaoyuan.zhaopin.com/job/CC145093010J40436470205"
+        }
+      ]
+    },
+    {
+      "round": 30,
+      "timestamp": "2026-05-21 16:37:20",
+      "jobs": []
+    },
+    {
+      "round": 31,
+      "timestamp": "2026-05-21 16:49:43",
+      "jobs": []
+    },
+    {
+      "round": 32,
+      "timestamp": "2026-05-21 18:08:44",
+      "jobs": [
+        {
+          "title": "AI Engineer-机器学习（校招）(A184797)",
+          "company": "未披露",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "机器学习,AI系统,数据处理,服务部署",
+          "requirements": "参与设计、构建和交付可扩展、可靠的AI驱动型应用与系统，涵盖机器学习模型开发、数据处理、服务部署及持续优化",
+          "source": "BOSS直聘",
+          "job_url": "https://www.zhipin.com/job_detail/bfb9bb549788a7520nV52t67E1RX"
+        }
+      ]
+    },
+    {
+      "round": 33,
+      "timestamp": "2026-05-21 18:09:42",
+      "jobs": [
+        {
+          "title": "AI Engineer-机器学习（校招）(A184797)",
+          "company": "未披露",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "",
+          "tech_tags": "机器学习,模型开发,数据处理,服务部署",
+          "requirements": "在敏捷团队中参与设计、构建和交付可扩展、可靠的AI驱动型应用与系统，涵盖机器学习模型开发、数据处理、服务部署及持续优化全流程",
+          "source": "BOSS直聘",
+          "job_url": "https://www.zhipin.com/job_detail/bfb9bb549788a7520nV52t67E1RX"
+        }
+      ]
+    },
+    {
+      "round": 34,
+      "timestamp": "2026-05-21 18:51:08",
+      "jobs": [
+        {
+          "title": "大模型算法工程师（校招/上海）",
+          "company": "百融云创",
+          "location": "上海",
+          "salary": "15-25K·15薪",
+          "benefits": "零食下午茶、节日福利、交通补助",
+          "tech_tags": "LLM,大模型,算法",
+          "requirements": "在校/应届，学历不限",
+          "source": "BOSS直聘",
+          "job_url": "https://m.zhipin.com/job_detail/befc3892d137c13a03N93ty7GVpX.html"
+        },
+        {
+          "title": "[25校招] 大模型压缩/推理/训练方向-AI平台",
+          "company": "小红书",
+          "location": "北京",
+          "salary": "未披露",
+          "benefits": "生日福利、住房补贴、团建聚餐、零食下午茶",
+          "tech_tags": "大模型,压缩,推理,训练",
+          "requirements": "在校/应届，本科",
+          "source": "BOSS直聘",
+          "job_url": "https://www.zhipin.com/job_detail/59fde0bdb89d69de03By39m1FFtS.html"
+        },
+        {
+          "title": "大模型算法工程师- 代码生成方向",
+          "company": "字节跳动",
+          "location": "北京",
+          "salary": "未披露",
+          "benefits": "就近租房补贴、餐饮及下午茶、年度体检、节日礼品、家庭关爱假",
+          "tech_tags": "大模型,代码生成,LLM",
+          "requirements": "在校/应届，博士",
+          "source": "BOSS直聘",
+          "job_url": "https://www.zhipin.com/job_detail/f6aa7bb1eac710b31H173Nm7FVNS.html"
+        },
+        {
+          "title": "营销用户增长算法工程师",
+          "company": "美团",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "算法建模,数据挖掘,用户增长",
+          "requirements": "1.深入业务数据进行数据挖掘算法建模，提供兼顾效率和解释性的模型能力。2.与战略和业务部门紧密合作...",
+          "source": "BOSS直聘",
+          "job_url": "https://www.zhipin.com/job_detail/dcf3c48e4e98bd4a03Z_092_GVdV.html"
+        },
+        {
+          "title": "软件开发/算法/AI工程师（26届实习）",
+          "company": "华为技术有限公司",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "AI,算法,软件开发",
+          "requirements": "1. 参与软件开发，维护及优化现有系统 2. 负责AI算法的研发与应用 3. 参与网络安全项目",
+          "source": "BOSS直聘",
+          "job_url": "https://m.zhipin.com/job_detail/efd58363f5ed10c103Z509m1FVRQ.html"
+        }
+      ]
+    },
+    {
+      "round": 35,
+      "timestamp": "2026-05-21 18:56:14",
+      "jobs": [
+        {
+          "title": "算法工程师（可接受应届生）",
+          "company": "北京思灵机器人科技有限责任公司",
+          "location": "北京",
+          "salary": "2.5-4.5万",
+          "benefits": "未披露",
+          "tech_tags": "具身智能,大模型",
+          "requirements": "可接受应届生",
+          "source": "智联招聘",
+          "job_url": "https://www.zhaopin.com/jobdetail/CC383625320J40773950709.htm"
+        },
+        {
+          "title": "人工智能大模型算法实习生",
+          "company": "信元公众信息发展有限责任公司",
+          "location": "北京·海淀区",
+          "salary": "3-5千",
+          "benefits": "未提供",
+          "tech_tags": "大模型,人工智能",
+          "requirements": "在校生/应届生，本科",
+          "source": "前程无忧",
+          "job_url": "https://jobs.51job.com/campus/caVDcGYQJoBjtUOAFmUjY.html"
+        },
+        {
+          "title": "机器学习实习生",
+          "company": "未披露",
+          "location": "深圳-科技园",
+          "salary": "300000元/月",
+          "benefits": "未披露",
+          "tech_tags": "机器学习",
+          "requirements": "学历不限",
+          "source": "猎聘",
+          "job_url": "https://campus.liepin.com/job/20988623"
+        },
+        {
+          "title": "人工智能工程师",
+          "company": "鸿富锦精密工业（武汉）有限公司",
+          "location": "武汉",
+          "salary": "未披露",
+          "benefits": "五险一金",
+          "tech_tags": "人工智能",
+          "requirements": "专业:人工智能",
+          "source": "应届生求职网",
+          "job_url": "http://www.yingjiesheng.com/job-007-971-873.html"
+        },
+        {
+          "title": "AI基础架构开发工程师",
+          "company": "未披露",
+          "location": "上海、香港",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "AI基础架构,开发工具",
+          "requirements": "25届校招，base上海、香港，负责高效且稳定的AI基础架构和开发工具",
+          "source": "脉脉高聘",
+          "job_url": "https://maimai.cn/article/detail?fid=1843980934&efid=79hYaoyV6ClCRYAEMyxK7A"
+        }
+      ]
+    },
+    {
+      "round": 36,
+      "timestamp": "2026-05-21 20:16:34",
+      "jobs": [
+        {
+          "title": "【杭州2026届校招-AI工程师招聘】",
+          "company": "云尖信息技术有限公司",
+          "location": "杭州",
+          "salary": "25-35k·14薪",
+          "benefits": "14薪",
+          "tech_tags": "AI",
+          "requirements": "硕士学历，应届相关经验",
+          "source": "猎聘",
+          "job_url": "https://m.liepin.com/lptjob/80458385?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%406_80458385%3A1%3A5f1b428b-53a5-4116-b2a1-2d269dd8e592"
+        },
+        {
+          "title": "【2022校招-AI芯片算子工程师招聘】",
+          "company": "未披露",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "",
+          "tech_tags": "AI,芯片,算子",
+          "requirements": "角色：作为一位GPU/AI架构与数学库工程师，我们期望您能交付高效率的算子库与数学库，参与常见神经网络模型在硬件上的实现与性能优化",
+          "source": "猎聘",
+          "job_url": "https://campus.liepin.com/job/40743631"
+        },
+        {
+          "title": "视觉算法工程师",
+          "company": "正佳网",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "图像处理,计算机视觉,图像识别,目标检测",
+          "requirements": "负责图像处理、计算机视觉领域算法的研究、实现和维护，包括但不限于图像预处理、图像识别、目标检测、图像跟踪",
+          "source": "拉勾",
+          "job_url": "https://www.lagou.com/gongsi/x136066068.html"
+        },
+        {
+          "title": "视觉算法工程师",
+          "company": "思奔旅程",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "图像处理,计算机视觉,图像识别,目标检测",
+          "requirements": "负责图像处理、计算机视觉领域算法的研究、实现和维护，包括但不限于图像预处理、图像识别、目标检测、图像跟踪",
+          "source": "拉勾",
+          "job_url": "https://www.lagou.com/gongsi/x144609756.html"
+        },
+        {
+          "title": "大模型应用工程师-校招",
+          "company": "未披露",
+          "location": "北京丰台区",
+          "salary": "1-1.6万·13薪",
+          "benefits": "13薪",
+          "tech_tags": "大模型,AI,应用",
+          "requirements": "本科, 校园招聘",
+          "source": "智联招聘",
+          "job_url": "http://www.zhaopin.com/jobdetail/CC143900590J40870266712.htm"
+        }
+      ]
+    },
+    {
+      "round": 37,
+      "timestamp": "2026-05-21 20:36:10",
+      "jobs": [
+        {
+          "title": "WirelessLLM Model Engineering Intern",
+          "company": "RAK瑞科慧联",
+          "location": "深圳",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "LLM,Model Engineering",
+          "requirements": "实习周期3-6个月，每周至少3天，可部分远程",
+          "source": "BOSS直聘",
+          "job_url": "https://www.zhipin.com/job_detail/3cf28beaf2f56cc50ndy39m7FlNX"
+        },
+        {
+          "title": "大模型算法工程师（26届校招）",
+          "company": "大模型中心",
+          "location": "未披露",
+          "salary": "面议",
+          "benefits": "",
+          "tech_tags": "大语言模型,多模态模型,数据筛选,数据合成,模型训练,价值对齐",
+          "requirements": "硕士；研究大语言模型和多模态大模型关键技术",
+          "source": "智联招聘",
+          "job_url": "https://m.zhaopin.com/zhaopin/640f54d29c284eb294d8dd522dfffa63"
+        }
+      ]
+    },
+    {
+      "round": 38,
+      "timestamp": "2026-05-21 21:36:41",
+      "jobs": [
+        {
+          "title": "机器学习算法工程师-27届ByteIntern实习",
+          "company": "字节跳动",
+          "location": "北京海淀区中关村",
+          "salary": "500-510元/天",
+          "benefits": "未披露",
+          "tech_tags": "机器学习,风控,算法",
+          "requirements": "硕士",
+          "source": "BOSS直聘",
+          "job_url": "https://www.zhipin.com/zhaopin/01205d152e8573301n1839u0GQ~~"
+        },
+        {
+          "title": "AI工程师",
+          "company": "未披露",
+          "location": "未披露",
+          "salary": "未披露",
+          "benefits": "未披露",
+          "tech_tags": "Python,TensorFlow,PyTorch,深度学习",
+          "requirements": "本科及以上学历，计算机、数学、统计、电子等相关专业；掌握Python，熟悉深度学习框架",
+          "source": "猎聘",
+          "job_url": "https://m.liepin.com/lptjob/77297055?pgRef=c_h5_company_page%3Ac_h5_company_job_listcard%406_77297055%3A1%3Agw.5f89e00b-78533317"
+        }
+      ]
+    }
+  ]
+}
